@@ -123,13 +123,25 @@ footer{padding:2.5rem 0 0;color:var(--muted);font-size:.9rem}
       <p class="sub">Events I've anchored, organised, pitched at and promoted at KMCT Group of Institutions.</p>
       <div class="board" role="list">
         <div class="brow win" role="listitem"><span class="ev">Converge '26</span><span class="what">Reverse Pitch Competition. I developed a Proactive Workplace Engagement Framework and presented it to a panel of industry experts.</span><span class="st">2nd place</span></div>
-        <div class="brow" role="listitem"><span class="ev">TEDxKMCT S2</span><span class="what">I anchored the event on October 31 and served as a student organiser, supporting planning, coordination and on-ground execution.</span><span class="st">Anchor + organiser</span></div>
-        <div class="brow" role="listitem"><span class="ev">Confluence KMCT</span><span class="what">I anchored the Annual Research Conference for an audience of academicians, researchers and students.</span><span class="st">Anchored</span></div>
-        <div class="brow" role="listitem"><span class="ev">Speak for India</span><span class="what">I advanced to the zonal round of the public speaking platform.</span><span class="st">Zonal qualifier</span></div>
+        <div class="brow" role="listitem"><span class="ev">TEDxKMCT S2</span><span class="what">I anchored the event on October 31 and served as a student organiser and coordinator, supporting planning, coordination and on-ground execution.</span><span class="st">Anchor + organiser</span></div>
+        <div class="brow" role="listitem"><span class="ev">Confluence KMCT</span><span class="what">I anchored the Annual Research Conference for academicians, researchers and students, and served as a student volunteer at Confluence 2026.</span><span class="st">Anchor + volunteer</span></div>
+        <div class="brow" role="listitem"><span class="ev">Speak for India</span><span class="what">Federal Bank's intercollegiate debate competition, Kerala edition 2026-27. I took part in the block round in Calicut on 5 November and the zonal round in Kozhikode on 14 November.</span><span class="st">Zonal round</span></div>
         <div class="brow" role="listitem"><span class="ev">CMA Program</span><span class="what">I hosted the event and coordinated its proceedings.</span><span class="st">Anchored</span></div>
         <div class="brow" role="listitem"><span class="ev">KMCT Group</span><span class="what">Advertisements and promotional videos for the official social media pages, building a strong brand image.</span><span class="st">Created</span></div>
         <div class="brow" role="listitem"><span class="ev">Event styling</span><span class="what">Creative decoration and styling for institutional programs and functions.</span><span class="st">Applied</span></div>
         <div class="brow" role="listitem"><span class="ev">Converge '25 + '26</span><span class="what">Industry-Academia Conclaves hosted by KMCT GI, with industry professionals and academic leaders.</span><span class="st">Attended</span></div>
+      </div>
+    </section>
+
+    <section id="stamps" aria-labelledby="stamps-h">
+      <h2 id="stamps-h">Passport stamps</h2>
+      <p class="sub">Programmes, fests and competitions I've taken part in.</p>
+      <div class="stamps">
+        <div class="stamp"><span class="d">31 Oct 2026</span><h3>Young Innovators Programme 9.0</h3><p>I submitted an idea to the programme run by K-DISC, Government of Kerala, and received a Certificate of Recognition.</p></div>
+        <div class="stamp"><span class="d">Kerala Police</span><h3>Cyber First Responder</h3><p>I completed the awareness programme and took the Cyber Safety Pledge.</p></div>
+        <div class="stamp"><span class="d">8 Oct 2026</span><h3>Esperanza 2026</h3><p>A national-level management meet at KMCT School of Business. I took part in the Best Manager event.</p></div>
+        <div class="stamp"><span class="d">7 Oct 2026</span><h3>Marianova 2k26</h3><p>I took part in the management fest at St. Mary's College, Puthanangadi.</p></div>
+        <div class="stamp"><span class="d">28 Feb 2026</span><h3>IPE Business Quiz</h3><p>Organised by the Institute of Public Enterprise, Hyderabad with Malayala Manorama, in Calicut.</p></div>
       </div>
     </section>
 
@@ -193,7 +205,7 @@ footer{padding:2.5rem 0 0;color:var(--muted);font-size:.9rem}
 </div>
 
 <nav class="dock" aria-label="Sections">
-  <a href="#log">Log</a><a href="#carry-on">Skills</a><a href="#announcements">Languages</a><a href="#contact">Contact</a>
+  <a href="#log">Log</a><a href="#stamps">Stamps</a><a href="#carry-on">Skills</a><a href="#contact">Contact</a>
 </nav>
 
 <style>
@@ -207,6 +219,14 @@ footer{padding:2.5rem 0 0;color:var(--muted);font-size:.9rem}
 .fly.big .mini{transform:rotate(var(--a)) translateY(-3.4rem)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .dock{display:none}
+.stamps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr))}
+.stamp{position:relative;background:var(--panel);border:3px double var(--ink);border-radius:.8rem;padding:1rem 1.1rem 1.1rem;transform:rotate(-1.4deg);transition:transform .25s}
+.stamp:nth-child(even){transform:rotate(1.2deg)}
+.stamp:hover{transform:rotate(0) scale(1.02)}
+.stamp::after{content:"";position:absolute;top:.8rem;right:.9rem;width:.65rem;height:.65rem;border-radius:50%;background:var(--amber)}
+.stamp .d{font-family:"DM Mono",ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--muted)}
+.stamp h3{font-size:.98rem;font-weight:600;margin:.3rem 0 .4rem}
+.stamp p{margin:0;color:var(--muted);font-size:.95rem}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .js .rv.in{opacity:1;transform:none}
 @media(max-width:45.99rem){
